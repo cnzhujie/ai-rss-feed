@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:31:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:24:01 +0000</lastBuildDate>
     <item>
       <title>SkillRefiner: Offline Skill Refinement from Historical Agent Traces</title>
       <link>https://huggingface.co/papers/2612.22969</link>
@@ -217,42 +217,6 @@ Automated harness optimization improves agents by learning from trajectories and
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>From States to Transitions: Revisiting Representation Alignment in World-Action Models</title>
-      <link>https://huggingface.co/papers/2612.24271</link>
-      <description>By Zhihao Xie, Yuanhao Wang, Jingxin Wang, Yuxin Cheng, Ziyang Ye, et al.
-
-World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.24271</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding</title>
-      <link>https://huggingface.co/papers/2612.24502</link>
-      <description>By Kaichen Zhang, Wei Liu, Wei Huang, Peixian Chen, Weibo Gu, et al.
-
-Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introdu...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.24502</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers</title>
-      <link>https://huggingface.co/papers/2612.24625</link>
-      <description>By Enhao Huang, Kaichun Hu, Yiming Li, Mengze Hong, Di Jiang, et al.
-
-Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, ...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.24625</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows</title>
-      <link>https://huggingface.co/papers/2612.24280</link>
-      <description>By Enhao Huang, Nanjun Zhou, Yiming Li, Mengze Hong, Benying Tan, et al.
-
-When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decisi...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.24280</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models</title>
       <link>https://huggingface.co/papers/2612.24482</link>
       <description>By Filip Wolf, Blaž Rolih, Luka Čehovin Zajc
@@ -458,6 +422,42 @@ Consumer dual-fisheye panoramic cameras have made panoramic capture widely acces
 Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and comp...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.27224</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>DeFormer: Latent-Based Music Source Separation Beyond Four Stems</title>
+      <link>https://huggingface.co/papers/2612.27220</link>
+      <description>By Or Tal, Yossi Adi
+
+In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.27220</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Online Context Distillation: Learning from a Single Forward Pass</title>
+      <link>https://huggingface.co/papers/2612.26372</link>
+      <description>By Jesper Derehag
+
+Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.26372</guid>
+      <pubDate>Wed, 16 Dec 2026 11:09:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Implicit Neural Tokenizers</title>
+      <link>https://huggingface.co/papers/2612.26601</link>
+      <description>By Benjamin Minixhofer, Clara Meister, Omer Goldman, Anna Korhonen, Edoardo M. Ponti
+
+We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture o...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.26601</guid>
+      <pubDate>Wed, 16 Dec 2026 13:53:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search</title>
+      <link>https://huggingface.co/papers/2612.26861</link>
+      <description>By Michael Dinzinger, Saber Zerhoudi, Michael Granitzer
+
+LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for fe...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.26861</guid>
+      <pubDate>Wed, 16 Dec 2026 16:05:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

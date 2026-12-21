@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:17:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:03:05 +0000</lastBuildDate>
     <item>
       <title>WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning</title>
       <link>https://huggingface.co/papers/2612.09051</link>
@@ -19,13 +19,22 @@ Turning a design brief into a geometric shape that can be built and used means s
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It</title>
-      <link>https://huggingface.co/papers/2612.11030</link>
-      <description>By Haoyu Wang, Zhiyu Yang, Zhen Wang, Hanqing Wang, Kaichen Huang, et al.
+      <title>LQ-Molecule: Modeling all-atom biomolecular dynamics</title>
+      <link>https://huggingface.co/papers/2612.11317</link>
+      <description>By Yi Wang, Xincheng Zeng, Sihao Yuan, Shimian Li, Tianyu Zhao, et al.
 
-Language agents are now given work that runs far longer than one context window. Such work depends on state, what has been received, decided and promised so far, and agent systems hold it by compacting the context and by letting the agent write files. Whether held state stays correct is hard to stud...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.11030</guid>
+Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian genera...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.11317</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents</title>
+      <link>https://huggingface.co/papers/2612.10994</link>
+      <description>By Derek Li, Shaopeng Guo, Chen Zhong, Zhenhang Weng, Siyu Qi, et al.
+
+Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate stat...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.10994</guid>
+      <pubDate>Mon, 07 Dec 2026 12:52:03 +0000</pubDate>
     </item>
     <item>
       <title>Rethinking Exploration in Online RL with Diffusion-Based Robot Policies</title>
@@ -37,22 +46,13 @@ Reinforcement learning (RL) offers a promising approach to post-training diffusi
       <pubDate>Thu, 10 Dec 2026 23:14:40 +0000</pubDate>
     </item>
     <item>
-      <title>Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</title>
-      <link>https://huggingface.co/papers/2612.21511</link>
-      <description>By Yuqing Yang, Wang Bill Zhu, Xinyue Cui, Ziyi Liu, Brihi Joshi, et al.
+      <title>vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</title>
+      <link>https://huggingface.co/papers/2612.20556</link>
+      <description>By Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, et al.
 
-Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not told. We introduce F...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.21511</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models</title>
-      <link>https://huggingface.co/papers/2612.22854</link>
-      <description>By Changhao Pan, Xueyi Pu, Yifu Chen, Ruiqi Li, Yu Zhang, et al.
-
-Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable p...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.22854</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.20556</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</title>
@@ -80,15 +80,6 @@ Speech deepfake detectors that look solved on their own benchmark break down on 
 Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 36...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.22924</guid>
       <pubDate>Mon, 14 Dec 2026 18:55:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies</title>
-      <link>https://huggingface.co/papers/2612.24627</link>
-      <description>By Haoyang Su
-
-Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each year, the bottleneck is no longer writing prose for a known topic. Instead, two upstream problems must be solved. It must first be decided when and where a new survey i...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.24627</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>FEAL: The First Exam for Agentic Laboratories</title>
@@ -172,15 +163,6 @@ Practitioners are typically interested in answering three types of questions fro
       <pubDate>Wed, 16 Dec 2026 21:20:47 +0000</pubDate>
     </item>
     <item>
-      <title>EMCoP: Efficient Multi-Task Cooperative Perception</title>
-      <link>https://huggingface.co/papers/2612.29142</link>
-      <description>By Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu, Srikanth Krishnamurthy, et al.
-
-Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.29142</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation</title>
       <link>https://huggingface.co/papers/2612.29445</link>
       <description>By Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli, et al.
@@ -196,6 +178,33 @@ Recent video generation models produce visually compelling videos, yet they ofte
 
 World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving hist...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.29367</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</title>
+      <link>https://huggingface.co/papers/2612.28863</link>
+      <description>By Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu, Sijia Yao, et al.
+
+Modern software and terminal agents are post-trained and evaluated inside uniform "greenhouse" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfa...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.28863</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents</title>
+      <link>https://huggingface.co/papers/2612.22483</link>
+      <description>By Zhaolin Sun, Fengyu Yang, Sifan Zhou, Ziyao Zeng, Zhi Tao, et al.
+
+Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, pla...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.22483</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training</title>
+      <link>https://huggingface.co/papers/2612.29491</link>
+      <description>By Weize Liu, Yunhao Wang, Zongxia Li, Chen Qian, Chengcheng Xu, et al.
+
+Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into s...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.29491</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -334,15 +343,6 @@ Flow-matching action experts in world action models (WAMs) and vision-language-a
       <pubDate>Thu, 17 Dec 2026 16:11:43 +0000</pubDate>
     </item>
     <item>
-      <title>PEAR-Go: Learning to Use Robots Efficiently</title>
-      <link>https://huggingface.co/papers/2612.29072</link>
-      <description>By Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang
-
-Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no p...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.29072</guid>
-      <pubDate>Thu, 17 Dec 2026 16:26:37 +0000</pubDate>
-    </item>
-    <item>
       <title>StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</title>
       <link>https://huggingface.co/papers/2612.29130</link>
       <description>By Israel Ben David, Noam Issachar, Matan Levy, Dani Lischinski
@@ -359,15 +359,6 @@ Stereoscopic video generation requires two views that agree on shared surfaces w
 Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improv...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.29132</guid>
       <pubDate>Thu, 17 Dec 2026 16:56:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</title>
-      <link>https://huggingface.co/papers/2612.29160</link>
-      <description>By Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu, Yufan Deng, et al.
-
-Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.29160</guid>
-      <pubDate>Thu, 17 Dec 2026 17:08:15 +0000</pubDate>
     </item>
     <item>
       <title>WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence</title>
@@ -458,6 +449,15 @@ In the self-evolving paradigm of large multimodal models, a Proposer and a Solve
 We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.29449</guid>
       <pubDate>Thu, 17 Dec 2026 18:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</title>
+      <link>https://huggingface.co/papers/2612.30215</link>
+      <description>By Yang Zhou, Zixuan Huang, Sunzhu Li, Guiyong Zheng, Zhimin Yang, et al.
+
+Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to gener...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.30215</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

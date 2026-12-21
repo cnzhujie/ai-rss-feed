@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:49:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:27:41 +0000</lastBuildDate>
     <item>
       <title>TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection</title>
       <link>https://huggingface.co/papers/2612.27680</link>
@@ -17,6 +17,15 @@
 Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as a...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.27680</guid>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Privacy-Preserving Video Understanding with Small Vision-Language Models</title>
+      <link>https://huggingface.co/papers/2612.08468</link>
+      <description>By Carlos Hinojosa, Jhon Lopez, Bernard Ghanem
+
+Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.08468</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>LQ-Molecule: Modeling all-atom biomolecular dynamics</title>
@@ -46,15 +55,6 @@ Thinking With Images (TWI) -- grounding a region, focusing on it through a cropp
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Rethinking Exploration in Online RL with Diffusion-Based Robot Policies</title>
-      <link>https://huggingface.co/papers/2612.17766</link>
-      <description>By Zeeshan Khan, Javier Alejandro Lopetegui Gonzalez, Paul Pacaud, Shizhe Chen, Cordelia Schmid
-
-Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to disco...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.17766</guid>
-      <pubDate>Thu, 10 Dec 2026 23:14:40 +0000</pubDate>
-    </item>
-    <item>
       <title>CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication</title>
       <link>https://huggingface.co/papers/2612.19738</link>
       <description>By Lin Zhang, Zhuoming Liu, Zhuoran Yu, Yue Fan, Xinyi Wang, et al.
@@ -82,21 +82,12 @@ Agent harnesses control what large language models (LLMs) see and what they can 
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</title>
-      <link>https://huggingface.co/papers/2612.21677</link>
-      <description>By Yiyuan Yang, Guodong Long, Xiangpeng Yang, Dikai Liu, Qinghua Lu, et al.
+      <title>GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors</title>
+      <link>https://huggingface.co/papers/2612.22925</link>
+      <description>By Qi Wu, Tarasha Khurana, Deva Ramanan, Khiem Vuong
 
-Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a key challenge for VLAs, particularly under...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.21677</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</title>
-      <link>https://huggingface.co/papers/2612.23279</link>
-      <description>By Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin, Ksenia Lysikova, et al.
-
-Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.23279</guid>
+Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.22925</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -125,15 +116,6 @@ AI agents are reshaping scientific discovery by helping scientists generate hypo
 Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play e...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.23707</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search</title>
-      <link>https://huggingface.co/papers/2612.23820</link>
-      <description>By Jiuhong Xiao, Ning Zhang, Adrian Bojko, Giuseppe Loianno
-
-Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep h...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.23820</guid>
-      <pubDate>Tue, 15 Dec 2026 06:08:04 +0000</pubDate>
     </item>
     <item>
       <title>Can Weight-Space Programming Replace GRPO for LLM Post-Training?</title>
@@ -226,6 +208,24 @@ Animating a 3D asset should change how it moves, not what it is. Yet recent feed
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets</title>
+      <link>https://huggingface.co/papers/2612.29781</link>
+      <description>By T. J. Barton, DX Research Group
+
+Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps,...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.29781</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves</title>
+      <link>https://huggingface.co/papers/2612.29654</link>
+      <description>By T. J. Barton
+
+Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line progra...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.29654</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>BSM Atlas: Forces and Matter Beyond the Standard Model</title>
       <link>https://huggingface.co/papers/2612.27739</link>
       <description>By Davi Bastos Costa, James Evans, Chenhao Tan
@@ -233,15 +233,6 @@ Animating a 3D asset should change how it moves, not what it is. Yet recent feed
 Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, togeth...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.27739</guid>
       <pubDate>Thu, 17 Dec 2026 01:36:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ageval: Composable and Durable Framework for Evaluating Long-Running Agents</title>
-      <link>https://huggingface.co/papers/2612.28044</link>
-      <description>By Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, et al.
-
-As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often cou...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.28044</guid>
-      <pubDate>Thu, 17 Dec 2026 06:55:04 +0000</pubDate>
     </item>
     <item>
       <title>DECIDE Benchmark: Decision Evaluation in Calls</title>
@@ -298,15 +289,6 @@ We present PhyState, a world model that forecasts the physics-grounded 4D future
       <pubDate>Thu, 17 Dec 2026 15:03:22 +0000</pubDate>
     </item>
     <item>
-      <title>Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation</title>
-      <link>https://huggingface.co/papers/2612.29327</link>
-      <description>By Sambal Shikhar, Lee Ming Xiang, Zhaksylyk Kabashev, Jean Lahoud, Sandesh Bharadwaj, et al.
-
-Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well the...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.29327</guid>
-      <pubDate>Thu, 17 Dec 2026 18:27:25 +0000</pubDate>
-    </item>
-    <item>
       <title>Benchmarking Embodied Fluid Intelligence</title>
       <link>https://huggingface.co/papers/2612.29393</link>
       <description>By Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen, et al.
@@ -325,13 +307,13 @@ Discrete diffusion language models can generate many tokens in parallel, but typ
       <pubDate>Thu, 17 Dec 2026 18:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>AMoMo: The Future as a Query for World Motion Models</title>
-      <link>https://huggingface.co/papers/2612.29449</link>
-      <description>By Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen
+      <title>RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking</title>
+      <link>https://huggingface.co/papers/2612.29448</link>
+      <description>By Connor Dunlop, Pinar Yanardag
 
-We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.29449</guid>
-      <pubDate>Thu, 17 Dec 2026 18:59:59 +0000</pubDate>
+Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and th...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.29448</guid>
+      <pubDate>Thu, 17 Dec 2026 18:59:58 +0000</pubDate>
     </item>
     <item>
       <title>WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</title>
@@ -457,6 +439,24 @@ Small-scale language model pretraining routinely guides billion-parameter recipe
 
 Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline traject...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.31328</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models</title>
+      <link>https://huggingface.co/papers/2612.04365</link>
+      <description>By Filipe Laitenberger, Dawid Jan Kopiczko, Patrick Haller, Yuki M Asano, Alan Akbik
+
+Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture wit...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.04365</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities</title>
+      <link>https://huggingface.co/papers/2612.31221</link>
+      <description>By Florian Hönicke, Saba Sturua, Quentin Herreros, Michael Günther, Andreas Koukounas, et al.
+
+We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingu...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.31221</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

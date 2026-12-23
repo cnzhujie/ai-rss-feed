@@ -8,16 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:47:49 +0000</lastBuildDate>
-    <item>
-      <title>The Cost of Sounding Different: Accent Bias in Audio Language Models</title>
-      <link>https://huggingface.co/papers/2612.35377</link>
-      <description>By Aruna Srivastava, Orevaoghene Ahia, Li Lucy, Ashley Christendat, Sameep Chattopadhyay, et al.
-
-Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing u...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35377</guid>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 20:31:02 +0000</lastBuildDate>
     <item>
       <title>Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards</title>
       <link>https://huggingface.co/papers/2612.16076</link>
@@ -44,6 +35,15 @@ NeuraTensor is an open-source PyTorch library for sequence models in which a lay
 Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a t...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.18237</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>WAMology: What Matters in World Action Modeling</title>
+      <link>https://huggingface.co/papers/2612.29375</link>
+      <description>By Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, et al.
+
+World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit th...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.29375</guid>
+      <pubDate>Thu, 17 Dec 2026 18:47:30 +0000</pubDate>
     </item>
     <item>
       <title>AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles</title>
@@ -91,15 +91,6 @@ Selecting among models with similar performance can require many evaluations, es
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing</title>
-      <link>https://huggingface.co/papers/2612.32299</link>
-      <description>By Yipeng Shen, Qianxu Wang, Jianwen Wu, Meiling Wang, Mingyan Yang, et al.
-
-Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven costs across each mode...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.32299</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?</title>
       <link>https://huggingface.co/papers/2612.33171</link>
       <description>By Zhengxiang Cheng, Ruixuan Jia, Yuanning Feng, Yongchao Chen
@@ -127,31 +118,22 @@ Recent advances in large language models (LLMs) have enabled both general-purpos
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul</title>
-      <link>https://huggingface.co/papers/2612.34617</link>
-      <description>By Ridlo Abelian
+      <title>ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels</title>
+      <link>https://huggingface.co/papers/2612.32866</link>
+      <description>By Lngel Kyo
 
-Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.34617</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.32866</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Experience Prompting: In-context Adaptation to Object Physics in Video Models</title>
-      <link>https://huggingface.co/papers/2612.34022</link>
-      <description>By Zitian Tang, Jerry Xia, Yinghua Zhou, Evan Luo, Maria Yan Ma, et al.
+      <title>A Gated MLP Is a Mixture of Rank-1 Experts</title>
+      <link>https://huggingface.co/papers/2612.23584</link>
+      <description>By Brandon Hsu
 
-Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the objects at hand and the p...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.34022</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache</title>
-      <link>https://huggingface.co/papers/2612.35527</link>
-      <description>By Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu
-
-Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retr...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35527</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.23584</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</title>
@@ -277,6 +259,15 @@ Memory-based search agents compress interaction histories into compact memories,
 
 Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how m...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.34680</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
+      <link>https://huggingface.co/papers/2612.35528</link>
+      <description>By Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke, et al.
+
+Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.35528</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -457,6 +448,15 @@ We focus on whole-body coordination, a central problem in mobile manipulation. B
 
 Language models have well-known scaling laws, popularized as "Chinchilla-optimal scaling": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.25545</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>VoxWM: A Self-Evolving Voxel World Model</title>
+      <link>https://huggingface.co/papers/2612.37697</link>
+      <description>By Xingjian Tian, Zhehan Tan, Hongyi Chen, Guohuan Xie, Haoqin Zhang, et al.
+
+Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.37697</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

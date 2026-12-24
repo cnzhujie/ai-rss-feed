@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:31:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:17:08 +0000</lastBuildDate>
+    <item>
+      <title>OmniSyntax: Code as a Unified Multimodal Representation for Agents</title>
+      <link>https://huggingface.co/papers/2612.15424</link>
+      <description>By Yuanhao Ban, Hengguang Zhou, Jiaqi Feng, Xiaohuan Pei, Justin Cui, et al.
+
+Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.15424</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards</title>
       <link>https://huggingface.co/papers/2612.16076</link>
@@ -46,15 +55,6 @@ World action models (WAMs) jointly predict future video and actions, typically b
       <pubDate>Thu, 17 Dec 2026 18:47:30 +0000</pubDate>
     </item>
     <item>
-      <title>AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles</title>
-      <link>https://huggingface.co/papers/2612.30173</link>
-      <description>By Wei Wang, Xinchen Yu, Junchen Zhu, Chunze Lin, Qing Luan, et al.
-
-Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberati...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.30173</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?</title>
       <link>https://huggingface.co/papers/2612.31265</link>
       <description>By Haizhou Shi, Srijan Bansal, Zeyu Liu, Shrey Pandit, Yiran Zhao, et al.
@@ -88,6 +88,15 @@ We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via th
 
 Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, a...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.30107</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates</title>
+      <link>https://huggingface.co/papers/2612.30987</link>
+      <description>By Mengqi He, Xin Shen, Xinyu Tian, Shu Zou, Jinhong Ni, et al.
+
+Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target que...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.30987</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -134,24 +143,6 @@ Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p
 We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with ...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.23584</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</title>
-      <link>https://huggingface.co/papers/2612.35514</link>
-      <description>By Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu
-
-We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with phys...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35514</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space</title>
-      <link>https://huggingface.co/papers/2612.35476</link>
-      <description>By Baiyang Dai, Yuanda Xu
-
-Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox w...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35476</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</title>
@@ -457,6 +448,15 @@ Language models have well-known scaling laws, popularized as "Chinchilla-optimal
 
 Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.37697</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters</title>
+      <link>https://huggingface.co/papers/2612.37124</link>
+      <description>By Dongxu Yang, Yuyu Luo, Youmin Chen, Ying Zhao, Xiaojian Liao
+
+Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often name...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.37124</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

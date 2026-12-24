@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:17:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:36:44 +0000</lastBuildDate>
     <item>
       <title>OmniSyntax: Code as a Unified Multimodal Representation for Agents</title>
       <link>https://huggingface.co/papers/2612.15424</link>
@@ -19,13 +19,13 @@ Multimodal models typically require a dedicated encoder and alignment training f
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards</title>
-      <link>https://huggingface.co/papers/2612.16076</link>
-      <description>By Yeyao Tao, Liaoyaqi Wang, Elias Stengel-Eskin, Hong Xu
+      <title>Understanding Active Perception in MLLM-Based Robot Policies</title>
+      <link>https://huggingface.co/papers/2612.20083</link>
+      <description>By Sohyun An, Tong Xie, Cho-Jui Hsieh
 
-Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We ...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.16076</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on prede...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.20083</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient</title>
@@ -55,24 +55,6 @@ World action models (WAMs) jointly predict future video and actions, typically b
       <pubDate>Thu, 17 Dec 2026 18:47:30 +0000</pubDate>
     </item>
     <item>
-      <title>Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?</title>
-      <link>https://huggingface.co/papers/2612.31265</link>
-      <description>By Haizhou Shi, Srijan Bansal, Zeyu Liu, Shrey Pandit, Yiran Zhao, et al.
-
-Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication,...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.31265</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</title>
-      <link>https://huggingface.co/papers/2612.31345</link>
-      <description>By Rui Li, Zexin He, Chengkai Jin, Zhi Hou, Xingang Pan
-
-While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effect...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.31345</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules</title>
       <link>https://huggingface.co/papers/2612.30616</link>
       <description>By Jin Nakamura, Naoki Takahashi, Yoshihide Sawada, Fumiya Uchiyama, Shota Takashiro, et al.
@@ -100,31 +82,13 @@ Multimodal foundation models couple visual and textual information, which can ma
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?</title>
-      <link>https://huggingface.co/papers/2612.33171</link>
-      <description>By Zhengxiang Cheng, Ruixuan Jia, Yuanning Feng, Yongchao Chen
+      <title>Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning</title>
+      <link>https://huggingface.co/papers/2612.32469</link>
+      <description>By Stephanie Milani, Zhicheng Zhang, Nicholay Topin, Lirong Xia, Fei Fang
 
-AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model's capabilities in a doma...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.33171</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization</title>
-      <link>https://huggingface.co/papers/2612.33075</link>
-      <description>By Chenxu Zhang, Jianchao Tan, Jiayu Qin, Pingwei Sun, Zixu Jiang, et al.
-
-Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can improve not only the target kernel, but also the optimizer guiding future searches -- and help cons...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.33075</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents</title>
-      <link>https://huggingface.co/papers/2612.33016</link>
-      <description>By Jiacheng Sang, Shicheng Liu, Marquita Ellis, Monica S. Lam
-
-Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.33016</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address thi...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.32469</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels</title>
@@ -145,105 +109,6 @@ We show that gated MLPs and mixture-of-experts (MoE) layers, two standard compon
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</title>
-      <link>https://huggingface.co/papers/2612.35593</link>
-      <description>By Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du, et al.
-
-Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed pri...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35593</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering</title>
-      <link>https://huggingface.co/papers/2612.35623</link>
-      <description>By Ramin Nakhli, Antoine Mercier, Mahesh Reddy, Ruan Erasmus, Fatih Porikli, et al.
-
-Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a sce...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35623</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</title>
-      <link>https://huggingface.co/papers/2612.35523</link>
-      <description>By Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, et al.
-
-Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with t...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35523</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution</title>
-      <link>https://huggingface.co/papers/2612.34997</link>
-      <description>By Yixuan Tang, Yi Yang
-
-Retrieved passages are relevant to a query when they provide the information needed to answer it. Existing training-free LLM rerankers estimate this relevance from query-key (QK) attention scores, assuming that passages receiving higher attention are more relevant. However, QK attention only reflect...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.34997</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory</title>
-      <link>https://huggingface.co/papers/2612.34253</link>
-      <description>By Seonho An, Min-Soo Kim
-
-Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must ...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.34253</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers</title>
-      <link>https://huggingface.co/papers/2612.34255</link>
-      <description>By Lai Wei, Yatai Li, Junhao Zhou, Xing Wang, Jin Wang, et al.
-
-Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isola...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.34255</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies</title>
-      <link>https://huggingface.co/papers/2612.10888</link>
-      <description>By Yuanhong Zheng, Boyang Xia, Rui Wang, Ruichuan An, Jungang Li, et al.
-
-While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pix...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.10888</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Contrastive Self-Distillation from User Feedback</title>
-      <link>https://huggingface.co/papers/2612.35151</link>
-      <description>By Changyue Wang, Qingyao Ai, Mo Yu, Blaze Chen, Weihang Su, et al.
-
-Large language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct errors, clarify requirements, or express dissatisfaction in follow-up messages, making subsequent user messages a cheap yet rich learning signal. Se...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35151</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Exploiting Complementary Item Information for Generative Recommendation</title>
-      <link>https://huggingface.co/papers/2612.35385</link>
-      <description>By Zhongjin Zhang, Cong Fu, Jiazhi Xia
-
-Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantizatio...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35385</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout</title>
-      <link>https://huggingface.co/papers/2612.35410</link>
-      <description>By Xintian Li, Zhishuai Zhang, Lu Jie
-
-Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet "verified" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchma...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.35410</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment</title>
-      <link>https://huggingface.co/papers/2612.34425</link>
-      <description>By Yifan Song, Zhicheng Yang, Yihong Luo, Jing Tang
-
-Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supe...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.34425</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents</title>
       <link>https://huggingface.co/papers/2612.34680</link>
       <description>By Mohit Joshi, Soumyadeep Nag, Vasu Sharma, Amit Sheth
@@ -262,130 +127,67 @@ Recent developments in video world modeling allow for interactive exploration of
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation</title>
-      <link>https://huggingface.co/papers/2612.36522</link>
-      <description>By Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang, Duochao Shi, et al.
+      <title>Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization</title>
+      <link>https://huggingface.co/papers/2605.10764</link>
+      <description>By Mengqi He, Xinyu Tian, Xin Shen, Shu Zou, Jinhong Ni, et al.
 
-On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36522</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-form threat model: the...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2605.10764</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Looping Can Improve LLM Self-Assessment</title>
-      <link>https://huggingface.co/papers/2612.36998</link>
-      <description>By Shiyu Ni, Minghao Tang, Sunhao Dai, Jiafeng Guo, Keping Bi
+      <title>med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement</title>
+      <link>https://huggingface.co/papers/2612.35112</link>
+      <description>By Huihui Xu, Lei Chen, Pengcheng Chen, Yirong Chen, Zhongxing Chen, et al.
 
-Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to ...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36998</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.35112</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation</title>
-      <link>https://huggingface.co/papers/2612.37602</link>
-      <description>By Wangyu Feng, Ziyu Chen, Zheyuan Yang, Caiyu Qu, Justice Ou, et al.
+      <title>Efficient Ensemble Attack for Semantic Segmentation</title>
+      <link>https://huggingface.co/papers/2607.27465</link>
+      <description>By Mengqi He, Jing Zhang
 
-We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each ...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37602</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+Semantic segmentation models are vulnerable to transferable adversarial perturbations, yet evaluating transfer attacks on dense prediction models can be computationally expensive. Existing ensemble attacks often rely on multiple surrogate models, increasing the computation cost, even harder for segm...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2607.27465</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning</title>
-      <link>https://huggingface.co/papers/2612.28209</link>
-      <description>By Yubo Li, Ramayya Krishnan, Rema Padman
+      <title>LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</title>
+      <link>https://huggingface.co/papers/2612.34691</link>
+      <description>By Shuqi Lu, Hongwang Xiao, Hui Wang, Haotian Liu, Angxiao Yue, et al.
 
-Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the r...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.28209</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.34691</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Mira-Action: Canonical Visual Action Maps for Robotic World Models</title>
-      <link>https://huggingface.co/papers/2612.36781</link>
-      <description>By Zeyuan He, Tianjia Liu, Yang-Tian Sun, Zehuan Huang, Rui Wang, et al.
+      <title>Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes</title>
+      <link>https://huggingface.co/papers/2612.29884</link>
+      <description>By Chaoyi Huang, Gangyi Luo
 
-Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pix...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36781</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.29884</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>WorkX: A Privacy-first and Cost-efficient AI Assistant</title>
-      <link>https://huggingface.co/papers/2612.36899</link>
-      <description>By DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He, et al.
+      <title>DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction</title>
+      <link>https://huggingface.co/papers/2612.35478</link>
+      <description>By Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel, et al.
 
-As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often requir...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36899</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete tr...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.35478</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE</title>
-      <link>https://huggingface.co/papers/2612.37744</link>
-      <description>By Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, et al.
+      <title>EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works</title>
+      <link>https://huggingface.co/papers/2612.34004</link>
+      <description>By Heqing Yang, Yang Yi, Zitong Bai, Xuanyu Yin, Fengjiao Chen, et al.
 
-Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37744</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels</title>
-      <link>https://huggingface.co/papers/2612.36354</link>
-      <description>By Aman Singh Thakur, Rishi Vedula
-
-Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences, summarization and machine translation, we find that six judges agree more with one another than wit...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36354</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>VAgentX: Unifying Video Agent Capabilities and Evaluation</title>
-      <link>https://huggingface.co/papers/2612.37373</link>
-      <description>By Yuxi Chen, Yingrui Wang, Yan Zhang, Yuecong Xu, Yeying Jin
-
-Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only the final video cannot tell whether these mechanisms survive the transfer, or what an agent does on...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37373</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scene-to-Scene Translation in 3D with Video Generative Priors</title>
-      <link>https://huggingface.co/papers/2612.36757</link>
-      <description>By Yuheng Liu, Xinke Li, Lingxiao Li, Ning Yu, Xiaohui Xie, et al.
-
-Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unified framework that pairs an image editor for editing sparse anchor views with a shared video generati...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36757</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>VOVR: Effective Vision-Only Video Restoration</title>
-      <link>https://huggingface.co/papers/2612.37737</link>
-      <description>By Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, et al.
-
-Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based met...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37737</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations</title>
-      <link>https://huggingface.co/papers/2612.37754</link>
-      <description>By Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim, Hyunsoo Cha, et al.
-
-In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37754</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RwR: Reconstructing High-Resolution Features without Reconstruction Loss</title>
-      <link>https://huggingface.co/papers/2612.36271</link>
-      <description>By MinKyu Lee, Eunseo Koh, Kangmin Seo, Hyun-Cheol Kim, Hyon-Gon Choo, et al.
-
-Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in univers...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36271</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning</title>
-      <link>https://huggingface.co/papers/2612.36561</link>
-      <description>By Yifan Lu, Haolin Yang, Ziyun Zou, Adinath Madhavrao Dukre, Yulong Li, et al.
-
-Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-st...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36561</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimen...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.34004</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents</title>
@@ -458,6 +260,204 @@ Interactive world models struggle to combine unbounded spatial persistence, fait
 Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often name...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.37124</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</title>
+      <link>https://huggingface.co/papers/2612.37536</link>
+      <description>By Heng You, Jinyi Liu, Haoran Li, Yuanliang Zhu, Hao Wei, et al.
+
+Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-W...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.37536</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation</title>
+      <link>https://huggingface.co/papers/2612.37032</link>
+      <description>By Yifan Yang, Yanlin Jin, Bowen Yang, Yunliang Wang, Zishuo Li, et al.
+
+Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (E...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.37032</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization</title>
+      <link>https://huggingface.co/papers/2612.36232</link>
+      <description>By Lixin Wu, Yunfei Liu, Qiao Cheng, Yitao Duan
+
+Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We prese...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.36232</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Parallelizing Flows for One-Pass Action Generation</title>
+      <link>https://huggingface.co/papers/2612.37079</link>
+      <description>By Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang, et al.
+
+Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.37079</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Imagining: Text-Only Training for Streaming Omni-Modal Interaction</title>
+      <link>https://huggingface.co/papers/2612.38500</link>
+      <description>By Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang, Yudi Shi, et al.
+
+A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streami...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38500</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gated and Higher-Rank Delta Learning</title>
+      <link>https://huggingface.co/papers/2612.38228</link>
+      <description>By Steve Ta, Yifan Zhang, Shuzhen Li, Jianyi Zhang, Hossein Valavi
+
+Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales the entire incoming st...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38228</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling</title>
+      <link>https://huggingface.co/papers/2612.38896</link>
+      <description>By Shuyao Xu, Xinyu Zhu, Wei-Lin Chen, Zhepei Wei, Rongcan Pei, et al.
+
+Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Env...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38896</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow</title>
+      <link>https://huggingface.co/papers/2612.38982</link>
+      <description>By Taekhyun Park, Minseop Kim, Sunghyun Sim, Hyerim Bae
+
+Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, bec...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38982</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model</title>
+      <link>https://huggingface.co/papers/2612.38306</link>
+      <description>By Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, Wenzhen Li, et al.
+
+Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38306</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</title>
+      <link>https://huggingface.co/papers/2612.39625</link>
+      <description>By Venus Team, Weizhi Chen, Sunhao Dai, Yong Deng, Jigang Ding, et al.
+
+As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regress...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39625</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ALBUM: Asset Localization By Unified Matching</title>
+      <link>https://huggingface.co/papers/2612.39740</link>
+      <description>By Huachen Gao, Xin Zhang, Youjia Zhang, Sibo Wu, Wending Zhou, et al.
+
+We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotatio...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39740</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Roll-JEPA: Compressing the World Without Losing Control</title>
+      <link>https://huggingface.co/papers/2612.37438</link>
+      <description>By Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, et al.
+
+Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.37438</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS</title>
+      <link>https://huggingface.co/papers/2612.38455</link>
+      <description>By Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu, et al.
+
+Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify mino...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38455</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation</title>
+      <link>https://huggingface.co/papers/2612.39464</link>
+      <description>By Sicheng Yang, Hongqiu Wang, Haipeng Zhou, Fei Song, Jiashu Xu, et al.
+
+Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time natural...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39464</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Geometry of Action-Induced Change in World Models</title>
+      <link>https://huggingface.co/papers/2612.39633</link>
+      <description>By Yupu Yao, Lu Cheng
+
+World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes acr...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39633</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Memory as Program: Should Agents Run Their Experience Instead of Rereading It?</title>
+      <link>https://huggingface.co/papers/2612.38570</link>
+      <description>By Tianyi Tang, Yuyang Li, Jie-Jing Shao, Haiyan Yin
+
+Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38570</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset</title>
+      <link>https://huggingface.co/papers/2612.39286</link>
+      <description>By Zhuoyu Wu, Wenhui Ou, Qinchen Wu, Mingze Sun, Pei-Sze Tan, et al.
+
+Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats eac...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39286</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>JevBot: Embodied Decision Models as Efficient Robot-Use Agents</title>
+      <link>https://huggingface.co/papers/2612.38446</link>
+      <description>By Tianshan Zhang, Arsh Chawla, Akira Zhao, Yue Yang, Hao Tang, et al.
+
+Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GP...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38446</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>See2Work: Benchmarking Working Agents in Realistic Visual Workspaces</title>
+      <link>https://huggingface.co/papers/2612.39200</link>
+      <description>By Zhen Fang, Xinyu Liu, Zhiming Zhang, Yiran Zhu, Qisheng Su, et al.
+
+AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39200</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs</title>
+      <link>https://huggingface.co/papers/2612.39604</link>
+      <description>By Zhengxuan Wei, Hanzhuo Huang, Xinghui Li, Xu Guo, Xunzhi Xiang, et al.
+
+Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they s...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39604</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Memor: Scaling Flexible Memory Decoding for Spatial Intelligence</title>
+      <link>https://huggingface.co/papers/2612.38632</link>
+      <description>By Nikhil Keetha, Yuchen Zhang, Johannes Schönberger, Duncan Zauss, Manuel Lopez-Antequera, et al.
+
+Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory tha...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38632</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Attention Attends to in Hyperbolic PDE Operator Learning with PITT</title>
+      <link>https://huggingface.co/papers/2612.39322</link>
+      <description>By Shuyang Xiang
+
+Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ig...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39322</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

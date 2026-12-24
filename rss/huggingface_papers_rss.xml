@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:36:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:16:46 +0000</lastBuildDate>
     <item>
       <title>OmniSyntax: Code as a Unified Multimodal Representation for Agents</title>
       <link>https://huggingface.co/papers/2612.15424</link>
@@ -28,21 +28,21 @@ General-purpose multimodal large language models (MLLMs) have emerged as promisi
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient</title>
-      <link>https://huggingface.co/papers/2612.36984</link>
-      <description>By Peter Fulle
+      <title>Meta-Learning Adaptations for Pretrained Language Models</title>
+      <link>https://huggingface.co/papers/2612.23287</link>
+      <description>By Mohammed Mazin, Mishal Muneer
 
-NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementatio...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36984</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression c...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.23287</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation</title>
-      <link>https://huggingface.co/papers/2612.18237</link>
-      <description>By Kaibo Jin, Yun Pei, Minghang Zhu, Yuxin Guo, Qibin Hu, et al.
+      <title>What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026</title>
+      <link>https://huggingface.co/papers/2612.28568</link>
+      <description>By Keisuke Watanabe
 
-Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a t...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.18237</guid>
+Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselv...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.28568</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -53,24 +53,6 @@ Object-goal navigation (ObjectNav) requires an agent to find a target object in 
 World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit th...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.29375</guid>
       <pubDate>Thu, 17 Dec 2026 18:47:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules</title>
-      <link>https://huggingface.co/papers/2612.30616</link>
-      <description>By Jin Nakamura, Naoki Takahashi, Yoshihide Sawada, Fumiya Uchiyama, Shota Takashiro, et al.
-
-We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LL...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.30616</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation</title>
-      <link>https://huggingface.co/papers/2612.30107</link>
-      <description>By Tenghan Zhong
-
-Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, a...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.30107</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates</title>
@@ -91,6 +73,15 @@ An unaddressed challenge in interpretable reinforcement learning (RL) is to enab
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</title>
+      <link>https://huggingface.co/papers/2612.32044</link>
+      <description>By Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, et al.
+
+Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by s...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.32044</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels</title>
       <link>https://huggingface.co/papers/2612.32866</link>
       <description>By Lngel Kyo
@@ -107,15 +98,6 @@ Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p
 We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with ...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.23584</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents</title>
-      <link>https://huggingface.co/papers/2612.34680</link>
-      <description>By Mohit Joshi, Soumyadeep Nag, Vasu Sharma, Amit Sheth
-
-Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how m...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.34680</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
@@ -190,58 +172,22 @@ Scalable pretraining and self-improvement of foundation models are promising app
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents</title>
-      <link>https://huggingface.co/papers/2612.37516</link>
-      <description>By Xingwu Zhang, Jingyi Zhang, Yuxi Wei, Fan Feng, Duanyang Du, et al.
+      <title>The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian</title>
+      <link>https://huggingface.co/papers/2612.33904</link>
+      <description>By Jinwoo Lee, Suin Lee, Hyunjung Shim
 
-Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, le...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37516</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them th...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.33904</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing</title>
-      <link>https://huggingface.co/papers/2612.37715</link>
-      <description>By Gal Fiebelman, Ishay Be'ery, Ianir Ideses, Sagie Benaim
+      <title>OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild</title>
+      <link>https://huggingface.co/papers/2612.35372</link>
+      <description>By Zhongrui Gui, Junyu Xie, Tengda Han, Weidi Xie, Andrew Zisserman
 
-Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existi...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37715</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction</title>
-      <link>https://huggingface.co/papers/2612.37736</link>
-      <description>By Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos
-
-Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this prob...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37736</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support</title>
-      <link>https://huggingface.co/papers/2612.36623</link>
-      <description>By Jonathan Kuzmanko
-
-Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions with...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.36623</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?</title>
-      <link>https://huggingface.co/papers/2612.37522</link>
-      <description>By Douyu Wu, Yinghua Hong, Gengxiong Zhuang, Zhixu Yue, Zhiyuan Zhu, et al.
-
-We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the rob...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.37522</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics</title>
-      <link>https://huggingface.co/papers/2612.25545</link>
-      <description>By Peter D. Sharpe, Sanjay Choudhry
-
-Language models have well-known scaling laws, popularized as "Chinchilla-optimal scaling": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.25545</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visi...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.35372</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>VoxWM: A Self-Evolving Voxel World Model</title>
@@ -295,6 +241,24 @@ Simultaneous machine translation (SiMT) must balance translation quality against
 
 Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.37079</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer</title>
+      <link>https://huggingface.co/papers/2612.37769</link>
+      <description>By Andrei Shelopugin, Kirill Klem, Nikita Vasyukhin
+
+Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.37769</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems</title>
+      <link>https://huggingface.co/papers/2612.36801</link>
+      <description>By Francesca Stefano, Francesco Zanichelli, Dietmar Jannach
+
+Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largel...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.36801</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -457,6 +421,42 @@ Models for spatial intelligence are largely built per task, yet they share one c
 
 Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ig...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.39322</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
+      <link>https://huggingface.co/papers/2612.39766</link>
+      <description>By Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, et al.
+
+Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39766</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Session Master Kit: Running a Long-Lived Autonomous Loop</title>
+      <link>https://huggingface.co/papers/2612.39690</link>
+      <description>By Leszek Sliwko
+
+Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomou...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39690</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions</title>
+      <link>https://huggingface.co/papers/2612.39004</link>
+      <description>By Hicham El Kaissi
+
+Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential wa...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39004</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training</title>
+      <link>https://huggingface.co/papers/2612.38888</link>
+      <description>By Thomas De Min, Dawid J. Kopiczko, Stéphane Lathuilière, Elisa Ricci, Massimiliano Mancini, et al.
+
+Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38888</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

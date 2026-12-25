@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:07:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:34:09 +0000</lastBuildDate>
     <item>
       <title>Meta-Learning Adaptations for Pretrained Language Models</title>
       <link>https://huggingface.co/papers/2612.23287</link>
@@ -35,15 +35,6 @@ Public sources read the address tag utm_source=chatgpt.com on a visit as a sign 
 Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically equivalent questions a...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.30876</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</title>
-      <link>https://huggingface.co/papers/2612.32044</link>
-      <description>By Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, et al.
-
-Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by s...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.32044</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</title>
@@ -82,24 +73,6 @@ General multimodal competence can coexist with weak local perception, temporal r
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works</title>
-      <link>https://huggingface.co/papers/2612.34004</link>
-      <description>By Heqing Yang, Yang Yi, Zitong Bai, Xuanyu Yin, Fengjiao Chen, et al.
-
-Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimen...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.34004</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian</title>
-      <link>https://huggingface.co/papers/2612.33904</link>
-      <description>By Jinwoo Lee, Suin Lee, Hyunjung Shim
-
-3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them th...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.33904</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild</title>
       <link>https://huggingface.co/papers/2612.35372</link>
       <description>By Zhongrui Gui, Junyu Xie, Tengda Han, Weidi Xie, Andrew Zisserman
@@ -115,6 +88,24 @@ Active speaker detection (ASD) determines speaking activity from pre-extracted f
 
 The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open alm...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.35524</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Language Models as Observers of Their Own Bias</title>
+      <link>https://huggingface.co/papers/2612.34280</link>
+      <description>By Emilio Ferrara
+
+Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.34280</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices</title>
+      <link>https://huggingface.co/papers/2612.34295</link>
+      <description>By Emilio Ferrara
+
+Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.34295</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -180,42 +171,6 @@ Designers use existing electronic design automation (EDA) tools to turn specific
 We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compact set of geometric ...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.37025</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Attention Attends to in Hyperbolic PDE Operator Learning with PITT</title>
-      <link>https://huggingface.co/papers/2612.39322</link>
-      <description>By Shuyang Xiang
-
-Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ig...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.39322</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
-      <link>https://huggingface.co/papers/2612.39766</link>
-      <description>By Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, et al.
-
-Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.39766</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Session Master Kit: Running a Long-Lived Autonomous Loop</title>
-      <link>https://huggingface.co/papers/2612.39690</link>
-      <description>By Leszek Sliwko
-
-Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomou...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.39690</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions</title>
-      <link>https://huggingface.co/papers/2612.39004</link>
-      <description>By Hicham El Kaissi
-
-Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential wa...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.39004</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training</title>
@@ -314,6 +269,15 @@ We present Multivac-RSI, a platform for general recursive self-improvement aimed
 
 Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.39025</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adaptive Gradient Descent Breaks the Silver Rate</title>
+      <link>https://huggingface.co/papers/2612.38130</link>
+      <description>By Maxim Divilkovskiy
+
+Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)app...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38130</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -458,6 +422,42 @@ Embodied AI policies are increasingly capable, but their growing computational d
 
 On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning a...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.40749</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>World2Code: Rethinking the Role of Video Diffusion in Code World Models</title>
+      <link>https://huggingface.co/papers/2612.41084</link>
+      <description>By Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, et al.
+
+Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance o...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.41084</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</title>
+      <link>https://huggingface.co/papers/2612.41229</link>
+      <description>By Jie Ying
+
+LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.41229</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>https://huggingface.co/papers/2612.41450</link>
+      <description>By Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, et al.
+
+Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.41450</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Knowledge Distillation as Conditional Generation</title>
+      <link>https://huggingface.co/papers/2507.14503</link>
+      <description>By Jiequan Cui, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, et al.
+
+Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative prob...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2507.14503</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

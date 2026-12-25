@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:54:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:19:42 +0000</lastBuildDate>
     <item>
       <title>OmniSyntax: Code as a Unified Multimodal Representation for Agents</title>
       <link>https://huggingface.co/papers/2612.15424</link>
@@ -71,15 +71,6 @@ An unaddressed challenge in interpretable reinforcement learning (RL) is to enab
 Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by s...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.32044</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels</title>
-      <link>https://huggingface.co/papers/2612.32866</link>
-      <description>By Lngel Kyo
-
-Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.32866</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>A Gated MLP Is a Mixture of Rank-1 Experts</title>
@@ -457,6 +448,15 @@ Post-training shapes LLM behavior, e.g., by aligning models with user preference
 
 A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state conve...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.39608</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness</title>
+      <link>https://huggingface.co/papers/2612.39594</link>
+      <description>By Kazuki Fujii, Hayate Iso, Yueying Li, Pavani Majety, Pantea Zardoshti, et al.
+
+Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.39594</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

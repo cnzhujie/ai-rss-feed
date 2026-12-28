@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:49:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:07:20 +0000</lastBuildDate>
     <item>
       <title>SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency</title>
       <link>https://huggingface.co/papers/2612.30876</link>
@@ -19,30 +19,21 @@ Previous spatial understanding approaches typically rely on vision-language mode
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</title>
-      <link>https://huggingface.co/papers/2612.32186</link>
-      <description>By Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai
-
-Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls rem...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.32186</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding</title>
-      <link>https://huggingface.co/papers/2612.32047</link>
-      <description>By Xiaoyang Yi, Wei Zhang, Qi Guo, Xiang Zeng, Tong Niu, et al.
-
-Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this g...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.32047</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation</title>
       <link>https://huggingface.co/papers/2612.31909</link>
       <description>By Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen, et al.
 
 Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photom...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.31909</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences</title>
+      <link>https://huggingface.co/papers/2612.32646</link>
+      <description>By Juhyun Park, Hyunjun Jang, Seungwon Lim, Sunghwan Kim, Junhee Cho, et al.
+
+Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these s...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.32646</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -88,6 +79,15 @@ Causal world models enable interactive video generation under camera and action 
 
 Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a con...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.34357</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech</title>
+      <link>https://huggingface.co/papers/2612.27098</link>
+      <description>By Qize Yu, Ziteng Cui, Yue Chen, Hongming Chen, Haojun Zhang, et al.
+
+Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reaso...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.27098</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -137,31 +137,13 @@ Video models can now render shots that hold up in an advertisement or a short fi
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence</title>
-      <link>https://huggingface.co/papers/2612.38897</link>
-      <description>By Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, et al.
+      <title>Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training</title>
+      <link>https://huggingface.co/papers/2612.37545</link>
+      <description>By Andrea Miele, Riccardo Tripodi, Robin Faro, Kimon Protopapas, Aurelien Lucchi, et al.
 
-High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.38897</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</title>
-      <link>https://huggingface.co/papers/2612.39800</link>
-      <description>By Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen, et al.
-
-Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components a...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.39800</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space</title>
-      <link>https://huggingface.co/papers/2612.39846</link>
-      <description>By Wanshui Gan, Jinghao Yan, Kaixu Chen, Xinyu Lian, Qiao Yu, et al.
-
-We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop envir...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.39846</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.37545</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging</title>
@@ -225,24 +207,6 @@ Large language model (LLM) agents increasingly perform tasks such as resolving c
 When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited i...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.37610</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</title>
-      <link>https://huggingface.co/papers/2612.31967</link>
-      <description>By Cheng Yang, Youjin Wang, Kun Liu, Haiyuan Wan, Xiang Liu, et al.
-
-Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capabil...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.31967</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>MoRA-World: A World Robots Can Practice In</title>
-      <link>https://huggingface.co/papers/2612.40964</link>
-      <description>By Ye Fang, Shuai Yang, Xin Ma, Yixuan Li, Dongzhou Cheng, et al.
-
-Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation ...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.40964</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Nesterov Policy Optimization</title>
@@ -458,6 +422,42 @@ Coding agents can now write editable CAD programs for 3D scans, yet on thin-wall
 
 Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsur...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.41334</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs</title>
+      <link>https://huggingface.co/papers/2612.40750</link>
+      <description>By Zihao He, Songhua Liu
+
+Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unsee...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.40750</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Motion World Models for Robot Control</title>
+      <link>https://huggingface.co/papers/2612.41448</link>
+      <description>By Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, Michael S. Ryoo
+
+We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.41448</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</title>
+      <link>https://huggingface.co/papers/2612.40707</link>
+      <description>By Yixuan Tang, Yi Yang
+
+Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce B...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.40707</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos</title>
+      <link>https://huggingface.co/papers/2612.40950</link>
+      <description>By Xunzhi Zheng, Dan Xu
+
+Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from r...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.40950</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

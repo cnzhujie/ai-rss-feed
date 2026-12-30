@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:42:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:19:03 +0000</lastBuildDate>
     <item>
       <title>Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs</title>
       <link>https://huggingface.co/papers/2612.21216</link>
@@ -146,15 +146,6 @@ Video diffusion models synthesize complex and visually-compelling dynamical scen
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents</title>
-      <link>https://huggingface.co/papers/2612.44020</link>
-      <description>By Emmanuel A. Olowe, Danial Chitnis
-
-Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disab...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.44020</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement</title>
       <link>https://huggingface.co/papers/2612.43788</link>
       <description>By Ziming Li, Jiatan Huang, Xiaoguang Guo, Xiao-ming Wu, Zehong Wang, et al.
@@ -200,22 +191,13 @@ Vision-language-action models (VLAs) often struggle with precise manipulation be
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration</title>
-      <link>https://huggingface.co/papers/2612.44332</link>
-      <description>By Xianpan Zhou, Yin Zhang, Tao Wu
+      <title>Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models</title>
+      <link>https://huggingface.co/papers/2606.31093</link>
+      <description>By Bin Xiao, Jingfu Dong, Changran Wang, Yitian Chen, Xiaoyu Zhao, et al.
 
-Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding ag...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.44332</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines</title>
-      <link>https://huggingface.co/papers/2612.45090</link>
-      <description>By Xu Lin
-
-Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable sta...</description>
-      <guid isPermaLink="true">https://huggingface.co/papers/2612.45090</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with ...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2606.31093</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference</title>
@@ -332,6 +314,15 @@ Can an LLM agent improve a model's performance by directly editing its weights? 
 
 Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.44936</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps</title>
+      <link>https://huggingface.co/papers/2612.45578</link>
+      <description>By Muxin Zhou, Lechen Zhang, Dezhen Song
+
+Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language mod...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.45578</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -458,6 +449,15 @@ Agents built on vision-language models (VLMs) can generate images by writing gra
 
 Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, su...</description>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.46632</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving</title>
+      <link>https://huggingface.co/papers/2612.46239</link>
+      <description>By Seungjae Lim, Sukmin Cho, Sumin Lee, Youngjin Kwon
+
+Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes in...</description>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.46239</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
